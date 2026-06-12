@@ -1,0 +1,25 @@
+{
+    padding:0px;
+    margin:0px; 
+}
+header{
+    background-color:blue;
+    color:white;
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+    dispaly:inline-block;
+    padding:10px;
+}
+section{
+    text-align: center;
+    height: 100vh;
+}
+footer{
+    background-color: blue;
+    color:white;
+    padding:10px;
+    text-align: center;
+}
